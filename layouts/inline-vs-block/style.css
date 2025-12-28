@@ -1,0 +1,14 @@
+div {
+    background-color: yellow;
+    border-style: solid;
+    margin: 5px;
+}
+
+span {
+    background-color: green;
+    border-style: solid;
+    margin: 5px;
+    display: block;
+}
+
+

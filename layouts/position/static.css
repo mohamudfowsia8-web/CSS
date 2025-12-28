@@ -1,0 +1,7 @@
+div {
+    position: fixed;
+    height: 200px;
+    width: 200px;
+    border: solid aqua 10px;
+    border-radius: 20px;
+}

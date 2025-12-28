@@ -1,0 +1,13 @@
+body {
+    background-color: rgb(246, 5, 45);
+    background-image: url(fm.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: right bottom;
+   background-attachment: fixed;
+    background-position: right
+    background-size: contain;
+
+}   
+
+
